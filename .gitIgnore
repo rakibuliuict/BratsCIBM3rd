@@ -1,0 +1,75 @@
+# Ignore dataset files and subdirectories
+Dataset/
+Dataset/123/
+Dataset/123/image_Tr/
+Dataset/123/image_Ts/
+Dataset/123/label_Tr/
+Dataset/123/label_Ts/
+Dataset/dataset.json
+Dataset/imagesTs/
+Dataset/image_Tr/
+Dataset/image_Ts/
+Dataset/label_Tr/
+Dataset/label_Ts/
+
+# Ignore .nii.gz files within specific Dataset subdirectories
+Dataset/image_Tr/*.nii.gz
+Dataset/image_Ts/*.nii.gz
+Dataset/label_Tr/*.nii.gz
+Dataset/label_Ts/*.nii.gz
+
+# Ignore .nii.gz files within specific 123 subdirectories
+Dataset/123/image_Tr/*.nii.gz
+Dataset/123/image_Ts/*.nii.gz
+Dataset/123/label_Tr/*.nii.gz
+Dataset/123/label_Ts/*.nii.gz
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore environment and dependency files
+env/
+venv/
+ENV/
+venv.bak/
+.env
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore backup files
+*.bak
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore temporary files created by editors
+*~
+*.swp
+*.swo
+
+# Ignore VSCode workspace settings
+.vscode/
+
+# Ignore coverage reports
+coverage/
+*.cover
+*.coverage
+*.coverage.*
+.cache
+.nosetests.xml
+coverage.xml
+*.coveragerc
+
+# Ignore build artifacts
+build/
+dist/
+*.egg-info/
